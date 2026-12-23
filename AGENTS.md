@@ -22,8 +22,6 @@ fix: correct ram slot count for micro-atx boards
 docs: explain compatibility rules in readme
 ```
 
-The four commits predating this convention are left as-is. Don't rewrite them.
-
 ## PR conventions
 
 PR bodies use two sections. The installed `pr` skill's default template adds a third, `## Merge Danger`; skip it — this repo has no deploy and no consumers, so a one-way/two-way door assessment is ceremony.
