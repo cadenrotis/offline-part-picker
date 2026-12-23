@@ -35,8 +35,7 @@ PR bodies use two sections. The installed `pr` skill's default template adds a t
 
 ## Evidence
 
-- **Before:** <screenshot, output, or failing test run>
-  **After:** <screenshot, output, or passing test run>
+Don't need to provide an evidence section for now. The user/maintainer will review changes on their own.
 ```
 
 Keep prose brief.
