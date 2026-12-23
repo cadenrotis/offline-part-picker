@@ -1,4 +1,4 @@
-# Custom PC Part Picker
+# Offline Part Picker
 
 Static, local-first PC part picker. Users assemble a build from a small default
 catalog, or add their own custom part when it isn't in the catalog.
@@ -40,11 +40,17 @@ Don't need to provide an evidence section for now. The user/maintainer will revi
 
 Keep prose brief.
 
+## Stack
+
+Plain HTML, CSS, and JavaScript. ES modules, no build step, no bundler, no framework, no type checking. `package.json` is a manifest only — `"type": "module"` and a `test` script — with zero dependencies. Tests run on `node --test`. See `docs/adr/0004-plain-javascript-no-build-step.md`.
+
+Because there is no type checking, the tests in `test/` are the only thing that catches a mismatched field. Treat them as load-bearing.
+
 ## Agent skills
 
 ### Issue tracker
 
-Issues and specs live as GitHub issues in `cadenrotis/custom-pc-part-picker`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues and specs live as GitHub issues in `cadenrotis/offline-part-picker`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
